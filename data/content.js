@@ -13,7 +13,7 @@ const GENRE_PAGES = {
   gospel:  { label: "Gospel",                href: "genres/gospel.html",   built: true  },
   rnb:     { label: "R&B & Rock and Roll",   href: "genres/rnb-rock-and-roll.html", built: true  },
   soul:    { label: "Soul & Motown",         href: "genres/soul-motown.html", built: true  },
-  funk:    { label: "Funk",                  href: "genres/funk.html",     built: false },
+  funk:    { label: "Funk",                  href: "genres/funk.html",     built: true  },
   hiphop:  { label: "Hip-Hop",               href: "genres/hip-hop.html",  built: true  }
 };
 
@@ -128,6 +128,12 @@ const TIMELINE = [
         year: "1970s",
         title: "Funk goes mainstream",
         text: "The genre that emerged in the late 1960s reaches wider popularity.",
+        page: "funk"
+      },
+      {
+        year: "1970",
+        title: "James Brown’s “Funky Drummer”",
+        text: "Recorded in Cincinnati in November 1969 and released in March 1970, its drum break, improvised by Clyde Stubblefield, became one of the most frequently sampled recordings.",
         page: "funk"
       },
       {
