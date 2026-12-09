@@ -7,7 +7,7 @@
    ========================================================== */
 
 const GENRE_PAGES = {
-  blues:   { label: "Blues",                 href: "genres/blues.html",    built: false },
+  blues:   { label: "Blues",                 href: "genres/blues.html",    built: true  },
   jazz:    { label: "Jazz & Swing",          href: "genres/jazz-swing.html", built: false },
   bebop:   { label: "Bebop",                 href: "genres/bebop.html",    built: false },
   gospel:  { label: "Gospel",                href: "genres/gospel.html",   built: true  },
@@ -24,13 +24,13 @@ const TIMELINE = [
       {
         year: "1920",
         title: "“Crazy Blues” opens a market",
-        text: "Mamie Smith’s record gained momentum for a growing market of records sold to Black audiences.",
+        text: "Mamie Smith’s hit launched the “race records” market, music targeted to Black audiences.",
         page: "blues"
       },
       {
         year: "1923",
         title: "Bessie Smith’s “Downhearted Blues”",
-        text: "Written by Alberta Hunter and Lovie Austin, it sold hundreds of thousands of copies. Classic blues was a genre where Black women were the leading recording stars.",
+        text: "Written by Alberta Hunter and Lovie Austin, it was a major hit, selling hundreds of thousands of copies. Classic blues was a genre dominated by African American women.",
         page: "blues"
       }
     ]
@@ -80,8 +80,8 @@ const TIMELINE = [
       },
       {
         year: "1958",
-        title: "Two tributes to Bessie Smith",
-        text: "Dinah Washington and LaVern Baker each released a Bessie Smith tribute album, a documented link from the 1920s blues queens to 1950s singers.",
+        title: "Two albums sing Bessie Smith",
+        text: "Dinah Washington Sings Bessie Smith and LaVern Baker Sings Bessie Smith, both released in 1958, show continued interest in the “Empress of the Blues.”",
         page: "blues"
       }
     ]
