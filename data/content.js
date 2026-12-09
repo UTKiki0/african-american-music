@@ -9,7 +9,7 @@
 const GENRE_PAGES = {
   blues:   { label: "Blues",                 href: "genres/blues.html",    built: true  },
   jazz:    { label: "Jazz & Swing",          href: "genres/jazz-swing.html", built: true  },
-  bebop:   { label: "Bebop",                 href: "genres/bebop.html",    built: false },
+  bebop:   { label: "Bebop",                 href: "genres/bebop.html",    built: true  },
   gospel:  { label: "Gospel",                href: "genres/gospel.html",   built: true  },
   rnb:     { label: "R&B & Rock and Roll",   href: "genres/rnb-rock-and-roll.html", built: true  },
   soul:    { label: "Soul & Motown",         href: "genres/soul-motown.html", built: true  },
@@ -69,8 +69,14 @@ const TIMELINE = [
     events: [
       {
         year: "1940s",
-        title: "Bebop: faster, smaller, harder",
-        text: "Charlie Parker, Dizzy Gillespie and Thelonious Monk developed a style with faster tempos and solos built around chord changes, often in small groups.",
+        title: "Bebop: a reaction to swing",
+        text: "Carnegie Hall says bebop evolved “directly out of and as a reaction to the restrictions of the swing bands,” with extremely rapid tempos and improvised lines based on the harmony rather than the melody.",
+        page: "bebop"
+      },
+      {
+        year: "1945",
+        title: "Parker leads a Savoy session",
+        text: "On November 26, Charlie Parker led a record date for Savoy, recorded as Charlie Parker’s Reboppers, with tracks including “Ko-Ko.”",
         page: "bebop"
       }
     ]
