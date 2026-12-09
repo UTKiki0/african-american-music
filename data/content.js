@@ -14,7 +14,7 @@ const GENRE_PAGES = {
   rnb:     { label: "R&B & Rock and Roll",   href: "genres/rnb-rock-and-roll.html", built: false },
   soul:    { label: "Soul & Motown",         href: "genres/soul-motown.html", built: false },
   funk:    { label: "Funk",                  href: "genres/funk.html",     built: false },
-  hiphop:  { label: "Hip-Hop",               href: "genres/hip-hop.html",  built: false }
+  hiphop:  { label: "Hip-Hop",               href: "genres/hip-hop.html",  built: true  }
 };
 
 const TIMELINE = [
