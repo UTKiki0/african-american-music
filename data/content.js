@@ -11,7 +11,7 @@ const GENRE_PAGES = {
   jazz:    { label: "Jazz & Swing",          href: "genres/jazz-swing.html", built: false },
   bebop:   { label: "Bebop",                 href: "genres/bebop.html",    built: false },
   gospel:  { label: "Gospel",                href: "genres/gospel.html",   built: true  },
-  rnb:     { label: "R&B & Rock and Roll",   href: "genres/rnb-rock-and-roll.html", built: false },
+  rnb:     { label: "R&B & Rock and Roll",   href: "genres/rnb-rock-and-roll.html", built: true  },
   soul:    { label: "Soul & Motown",         href: "genres/soul-motown.html", built: false },
   funk:    { label: "Funk",                  href: "genres/funk.html",     built: false },
   hiphop:  { label: "Hip-Hop",               href: "genres/hip-hop.html",  built: true  }
@@ -67,22 +67,34 @@ const TIMELINE = [
     decade: "1950s",
     events: [
       {
+        year: "1951",
+        title: "“Rocket 88”: a candidate for the first rock and roll record",
+        text: "Credited to Jackie Brenston and his Delta Cats but played by Ike Turner’s band, it was recorded in Sam Phillips’s Memphis studio. Carnegie Hall calls it widely considered the first rock ’n’ roll record, though Turner himself disagreed.",
+        page: "rnb"
+      },
+      {
         year: "1953",
         title: "Big Mama Thornton’s “Hound Dog”",
         text: "Thornton was the first artist to record “Hound Dog,” written by Jerry Leiber and Mike Stoller. Her Peacock Records release spent 14 weeks on the R&B charts, seven of them at No. 1. Elvis Presley’s best-known version followed in 1956.",
         page: "rnb"
       },
       {
-        year: "1959",
-        title: "Berry Gordy starts Motown",
-        text: "Gordy founded Tamla Records in Detroit in January 1959 with an $800 family loan. It became the Motown Record Corporation in 1960.",
-        page: "soul"
+        year: "1955",
+        title: "Little Richard and Chuck Berry",
+        text: "Little Richard’s “Tutti Frutti” was released in November 1955, the same year as Berry’s “Maybellene.” Both were in the Rock Hall’s first class of inductees in 1986.",
+        page: "rnb"
       },
       {
         year: "1958",
         title: "Two albums sing Bessie Smith",
         text: "Dinah Washington Sings Bessie Smith and LaVern Baker Sings Bessie Smith, both released in 1958, show continued interest in the “Empress of the Blues.”",
         page: "blues"
+      },
+      {
+        year: "1959",
+        title: "Berry Gordy starts Motown",
+        text: "Gordy founded Tamla Records in Detroit in January 1959 with an $800 family loan. It became the Motown Record Corporation in 1960.",
+        page: "soul"
       }
     ]
   },
