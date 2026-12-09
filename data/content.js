@@ -8,7 +8,7 @@
 
 const GENRE_PAGES = {
   blues:   { label: "Blues",                 href: "genres/blues.html",    built: true  },
-  jazz:    { label: "Jazz & Swing",          href: "genres/jazz-swing.html", built: false },
+  jazz:    { label: "Jazz & Swing",          href: "genres/jazz-swing.html", built: true  },
   bebop:   { label: "Bebop",                 href: "genres/bebop.html",    built: false },
   gospel:  { label: "Gospel",                href: "genres/gospel.html",   built: true  },
   rnb:     { label: "R&B & Rock and Roll",   href: "genres/rnb-rock-and-roll.html", built: true  },
@@ -32,6 +32,18 @@ const TIMELINE = [
         title: "Bessie Smith’s “Downhearted Blues”",
         text: "Written by Alberta Hunter and Lovie Austin, it was a major hit, selling hundreds of thousands of copies. Classic blues was a genre dominated by African American women.",
         page: "blues"
+      },
+      {
+        year: "1923",
+        title: "Louis Armstrong’s first recordings",
+        text: "Armstrong made his first studio recordings with King Oliver’s band in April 1923. Wikipedia credits him with shifting jazz from collective improvisation to solo performance.",
+        page: "jazz"
+      },
+      {
+        year: "1927",
+        title: "Duke Ellington opens at the Cotton Club",
+        text: "Ellington’s orchestra began its engagement at Harlem’s Cotton Club in December 1927, building the national profile that carried him through the swing era.",
+        page: "jazz"
       }
     ]
   },
@@ -41,7 +53,7 @@ const TIMELINE = [
       {
         year: "1937",
         title: "Swing: written horns, improvised solos",
-        text: "Large dance bands alternated written horn arrangements with improvised solos. Count Basie’s “One O’Clock Jump” has brass and woodwinds trading riffs.",
+        text: "Swing bands of 15 or more musicians alternated improvised sections with arranged passages. Count Basie’s “One O’Clock Jump” uses riffs played as call and response between woodwinds and brass.",
         page: "jazz"
       },
       {
