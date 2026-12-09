@@ -67,10 +67,16 @@ const TIMELINE = [
     decade: "1950s",
     events: [
       {
-        year: "1950s",
-        title: "Big Mama Thornton records “Hound Dog”",
-        text: "Thornton was the first artist to record “Hound Dog,” a song that would later be remembered through other performers.",
+        year: "1953",
+        title: "Big Mama Thornton’s “Hound Dog”",
+        text: "Thornton was the first artist to record “Hound Dog,” written by Jerry Leiber and Mike Stoller. Her Peacock Records release spent 14 weeks on the R&B charts, seven of them at No. 1. Elvis Presley’s best-known version followed in 1956.",
         page: "rnb"
+      },
+      {
+        year: "1959",
+        title: "Berry Gordy starts Motown",
+        text: "Gordy founded Tamla Records in Detroit in January 1959 with an $800 family loan. It became the Motown Record Corporation in 1960.",
+        page: "soul"
       },
       {
         year: "1958",
@@ -111,6 +117,18 @@ const TIMELINE = [
         title: "Funk goes mainstream",
         text: "The genre that emerged in the late 1960s reaches wider popularity.",
         page: "funk"
+      },
+      {
+        year: "1973",
+        title: "A Bronx party, widely seen as hip-hop’s birth",
+        text: "At a back-to-school party at 1520 Sedgwick Avenue on August 11, DJ Kool Herc extended the short drum break the crowd loved most, what is now called the “break beat.”",
+        page: "hiphop"
+      },
+      {
+        year: "1979",
+        title: "“Rapper’s Delight”",
+        text: "The Sugar Hill Gang’s single, considered by many the first commercial rap song, peaked at No. 36 on the Hot 100 in January 1980.",
+        page: "hiphop"
       }
     ]
   },
@@ -126,13 +144,41 @@ const TIMELINE = [
     ]
   },
   {
+    decade: "1990s",
+    events: [
+      {
+        year: "1992",
+        title: "Mary J. Blige and hip-hop soul",
+        text: "Her debut album What’s the 411?, released on Uptown Records with Sean Combs as executive producer, is credited with pioneering the “hip-hop soul” sound.",
+        page: "hiphop"
+      }
+    ]
+  },
+  {
+    decade: "2000s",
+    events: [
+      {
+        year: "1999–2000s",
+        title: "R&B absorbs hip-hop",
+        text: "From the late 1990s, hip-hop and technology became the framework for R&B productions, as in Destiny’s Child’s “Say My Name” (1999).",
+        page: "rnb"
+      }
+    ]
+  },
+  {
     decade: "2010s",
     events: [
       {
         year: "2018",
         title: "Tharpe enters the Rock Hall",
-        text: "Brittany Howard of Alabama Shakes inducted Sister Rosetta Tharpe, honoring an early figure in rock guitar.",
+        text: "Sister Rosetta Tharpe was inducted into the Rock & Roll Hall of Fame in 2018, with Brittany Howard of Alabama Shakes listed alongside her induction.",
         page: "gospel"
+      },
+      {
+        year: "2018",
+        title: "Kendrick Lamar wins a Pulitzer",
+        text: "DAMN. won the Pulitzer Prize for Music, the first time the prize went to an artist outside classical and jazz.",
+        page: "hiphop"
       }
     ]
   },
@@ -150,6 +196,12 @@ const TIMELINE = [
         title: "Kendrick Lamar & SZA’s “Luther”",
         text: "It samples the 1982 Vandross and Lynn recording, tracing credit from Gaye’s songwriting to today.",
         page: "soul"
+      },
+      {
+        year: "2024",
+        title: "Cowboy Carter and country’s Black roots",
+        text: "Beyoncé’s album, released March 29, features Rhiannon Giddens on banjo and Black country artists including Shaboozey and Brittney Spencer. “Texas Hold ’Em” was the first country song by a Black woman to top both the Hot 100 and Hot Country Songs.",
+        page: "blues"
       }
     ]
   }
