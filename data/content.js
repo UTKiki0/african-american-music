@@ -12,7 +12,7 @@ const GENRE_PAGES = {
   bebop:   { label: "Bebop",                 href: "genres/bebop.html",    built: false },
   gospel:  { label: "Gospel",                href: "genres/gospel.html",   built: true  },
   rnb:     { label: "R&B & Rock and Roll",   href: "genres/rnb-rock-and-roll.html", built: true  },
-  soul:    { label: "Soul & Motown",         href: "genres/soul-motown.html", built: false },
+  soul:    { label: "Soul & Motown",         href: "genres/soul-motown.html", built: true  },
   funk:    { label: "Funk",                  href: "genres/funk.html",     built: false },
   hiphop:  { label: "Hip-Hop",               href: "genres/hip-hop.html",  built: true  }
 };
@@ -104,7 +104,7 @@ const TIMELINE = [
       {
         year: "1960s",
         title: "Gospel moves into soul",
-        text: "Gospel techniques such as repetition, shouts and stretched syllables carried over to secular performers including Aretha Franklin and James Brown.",
+        text: "Gospel singing, with its repeated phrases, shouts and moans, carried over into secular music. Carnegie Hall names Ray Charles, James Brown, Sam Cooke and Curtis Mayfield among those who tapped into it.",
         page: "soul"
       },
       {
@@ -129,6 +129,12 @@ const TIMELINE = [
         title: "Funk goes mainstream",
         text: "The genre that emerged in the late 1960s reaches wider popularity.",
         page: "funk"
+      },
+      {
+        year: "1971",
+        title: "Marvin Gaye asks “What’s Going On”",
+        text: "Gaye spoke of inner-city social problems in “What’s Going On.” Carnegie Hall notes Motown artists began addressing a range of social issues, including the Temptations in “Cloud Nine” (1968) and “Ball of Confusion” (1970).",
+        page: "soul"
       },
       {
         year: "1973",
