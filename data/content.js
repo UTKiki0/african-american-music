@@ -76,7 +76,7 @@ const TIMELINE = [
       {
         year: "1945",
         title: "Parker leads a Savoy session",
-        text: "On November 26, Charlie Parker led a record date for Savoy, recorded as Charlie Parker’s Reboppers, with tracks including “Ko-Ko.”",
+        text: "On November 26, Charlie Parker led his first record date as a leader, for Savoy, with tracks including “Billie’s Bounce” and “Ko Ko,” according to the Library of Congress.",
         page: "bebop"
       }
     ]
