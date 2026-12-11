@@ -111,7 +111,7 @@ const TIMELINE = [
       {
         year: "1959",
         title: "Berry Gordy starts Motown",
-        text: "Gordy founded Tamla Records in Detroit in January 1959 with an $800 family loan. It became the Motown Record Corporation in 1960.",
+        text: "Berry Gordy founded the company in Detroit on January 12, 1959, with an $800 loan from his family. A year later it was incorporated as the Motown Record Corporation.",
         page: "soul"
       }
     ]
@@ -180,7 +180,7 @@ const TIMELINE = [
       {
         year: "1982",
         title: "Luther Vandross & Cheryl Lynn",
-        text: "They record their own version of “If This World Were Mine,” the recording Kendrick Lamar and SZA would sample in 2024.",
+        text: "They record their own version of “If This World Were Mine,” the recording Kendrick Lamar and SZA would later sample.",
         page: "soul"
       }
     ]
@@ -235,15 +235,15 @@ const TIMELINE = [
       },
       {
         year: "2024",
-        title: "Kendrick Lamar & SZA’s “Luther”",
-        text: "It samples the 1982 Vandross and Lynn recording, tracing credit from Gaye’s songwriting to today.",
-        page: "soul"
-      },
-      {
-        year: "2024",
         title: "Cowboy Carter and country’s Black roots",
         text: "Beyoncé’s album, released March 29, features Rhiannon Giddens on banjo and Black country artists including Shaboozey and Brittney Spencer. “Texas Hold ’Em” was the first country song by a Black woman to top both the Hot 100 and Hot Country Songs.",
         page: "blues"
+      },
+      {
+        year: "2025",
+        title: "Kendrick Lamar & SZA’s “Luther”",
+        text: "It samples the 1982 Vandross and Lynn recording, tracing credit from Gaye’s songwriting to today. Billboard reported 13 consecutive weeks at No. 1 on the Hot 100.",
+        page: "soul"
       }
     ]
   }
