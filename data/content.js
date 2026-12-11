@@ -36,13 +36,7 @@ const TIMELINE = [
       {
         year: "1923",
         title: "Louis Armstrong’s first recordings",
-        text: "Armstrong made his first studio recordings with King Oliver’s band in April 1923. Wikipedia credits him with shifting jazz from collective improvisation to solo performance.",
-        page: "jazz"
-      },
-      {
-        year: "1927",
-        title: "Duke Ellington opens at the Cotton Club",
-        text: "Ellington’s orchestra began its engagement at Harlem’s Cotton Club in December 1927, building the national profile that carried him through the swing era.",
+        text: "Armstrong was first recorded in 1923 with King Oliver’s Creole Jazz Band. The Library of Congress says his later Hot Five records moved him “more to the forefront, highlighting him as a soloist.”",
         page: "jazz"
       }
     ]
@@ -50,6 +44,12 @@ const TIMELINE = [
   {
     decade: "1930s",
     events: [
+      {
+        year: "1931",
+        title: "Ellington: “It Don’t Mean a Thing”",
+        text: "Duke Ellington wrote “It Don’t Mean a Thing (If It Ain’t Got That Swing),” and Carnegie Hall says that for a generation of music lovers those were words to live by.",
+        page: "jazz"
+      },
       {
         year: "1937",
         title: "Swing: written horns, improvised solos",
@@ -87,19 +87,19 @@ const TIMELINE = [
       {
         year: "1951",
         title: "“Rocket 88”: a candidate for the first rock and roll record",
-        text: "Credited to Jackie Brenston and his Delta Cats but played by Ike Turner’s band, it was recorded in Sam Phillips’s Memphis studio. Carnegie Hall calls it widely considered the first rock ’n’ roll record, though Turner himself disagreed.",
+        text: "Credited to Jackie Brenston and his Delta Cats, it was recorded by Ike Turner’s band at Sam Phillips’s Memphis studio. Carnegie Hall calls it widely considered the first rock ’n’ roll record, and the Library of Congress says Turner recalled being paid $20 apiece.",
         page: "rnb"
       },
       {
         year: "1953",
         title: "Big Mama Thornton’s “Hound Dog”",
-        text: "Thornton was the first artist to record “Hound Dog,” written by Jerry Leiber and Mike Stoller. Her Peacock Records release spent 14 weeks on the R&B charts, seven of them at No. 1. Elvis Presley’s best-known version followed in 1956.",
+        text: "Leiber and Stoller wrote “Hound Dog” especially for Thornton, who recorded it in August 1952. Elvis Presley’s later hit spurred lawsuits over publishing, and the Library of Congress says Thornton spent the rest of her life telling how Elvis got rich and famous with “her” song.",
         page: "rnb"
       },
       {
         year: "1955",
         title: "Little Richard and Chuck Berry",
-        text: "Little Richard’s “Tutti Frutti” was released in November 1955, the same year as Berry’s “Maybellene.” Both were in the Rock Hall’s first class of inductees in 1986.",
+        text: "Carnegie Hall dates Chuck Berry’s “Maybellene” to 1955, and credits him and Little Richard with transforming rhythm and blues into rock ’n’ roll. The Rock Hall inducted both in 1986.",
         page: "rnb"
       },
       {
@@ -169,7 +169,7 @@ const TIMELINE = [
       {
         year: "1979",
         title: "“Rapper’s Delight”",
-        text: "The Sugar Hill Gang’s single, considered by many the first commercial rap song, peaked at No. 36 on the Hot 100 in January 1980.",
+        text: "The Sugarhill Gang’s single was built on Chic’s bass line, and Nile Rodgers and Bernard Edwards later received co-writing credit. The Library of Congress calls it the pioneer that brought hip-hop to a larger market.",
         page: "hiphop"
       }
     ]
@@ -191,7 +191,7 @@ const TIMELINE = [
       {
         year: "1992",
         title: "Mary J. Blige and hip-hop soul",
-        text: "Her debut album What’s the 411?, released on Uptown Records with Sean Combs as executive producer, is credited with pioneering the “hip-hop soul” sound.",
+        text: "Her debut album What’s the 411?, released on July 28 on Uptown Records, produced what uDiscover Music calls the new hybrid genre of “hip-hop soul.”",
         page: "hiphop"
       }
     ]
@@ -219,7 +219,7 @@ const TIMELINE = [
       {
         year: "2018",
         title: "Kendrick Lamar wins a Pulitzer",
-        text: "DAMN. won the Pulitzer Prize for Music, the first time the prize went to an artist outside classical and jazz.",
+        text: "DAMN. won the Pulitzer Prize for Music. HISTORY.com calls it the first time the award went to a musical work outside classical music and jazz.",
         page: "hiphop"
       }
     ]
@@ -236,7 +236,7 @@ const TIMELINE = [
       {
         year: "2024",
         title: "Cowboy Carter and country’s Black roots",
-        text: "Beyoncé’s album, released March 29, features Rhiannon Giddens on banjo and Black country artists including Shaboozey and Brittney Spencer. “Texas Hold ’Em” was the first country song by a Black woman to top both the Hot 100 and Hot Country Songs.",
+        text: "NPR reported on March 29 that Beyoncé’s album features Rhiannon Giddens on banjo on “Texas Hold ’Em,” and Black country artists including Shaboozey, Brittney Spencer and Tanner Adell.",
         page: "blues"
       },
       {
