@@ -136,6 +136,12 @@ const TIMELINE = [
         title: "Funk emerges",
         text: "Funk’s emphasis on repeated grooves takes shape at the end of the decade.",
         page: "funk"
+      },
+      {
+        year: "1969",
+        title: "James Brown’s “Funky Drummer”",
+        text: "Recorded in Cincinnati in November 1969, its drum break, improvised by Clyde Stubblefield, became one of the most widely sampled funk beats of all time.",
+        page: "funk"
       }
     ]
   },
@@ -146,12 +152,6 @@ const TIMELINE = [
         year: "1970s",
         title: "Funk goes mainstream",
         text: "The genre that emerged in the late 1960s reaches wider popularity.",
-        page: "funk"
-      },
-      {
-        year: "1970",
-        title: "James Brown’s “Funky Drummer”",
-        text: "Recorded in Cincinnati in November 1969 and released in March 1970, its drum break, improvised by Clyde Stubblefield, became one of the most frequently sampled recordings.",
         page: "funk"
       },
       {
